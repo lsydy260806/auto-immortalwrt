@@ -27,5 +27,5 @@
 
 #替换含特殊字符（如URL）时，改用其他分隔符避免混淆：
 #sed -i 's#http://#https://#g' url.txt
-#sed -i 's#https://github.com/immortalwrt/luci.git;openwrt-24.10#https://github.com/lsydy260806/luci.git;openwrt-24.10#g' feeds.conf.default
+sed -i 's#https://github.com/immortalwrt/luci.git;openwrt-24.10#https://github.com/lsydy260806/luci.git;openwrt-24.10#g' feeds.conf.default
 #作为分隔符替代默认的/，防止路径中的/干扰匹配。
