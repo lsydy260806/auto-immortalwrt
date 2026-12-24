@@ -41,7 +41,7 @@ rm -rf feeds/packages/net/smartdns
 git clone https://github.com/lsydy260806/smartdns feeds/packages/net/smartdns
 
 #调整luci-app-rtp2httpd插件
-rm -rf feeds/luci/applications/luci-app-rtp2httpd
-git clone https://github.com/lsydy260806/luci-app-rtp2httpd feeds/luci/applications/luci-app-rtp2httpd
-rm -rf feeds/packages/net/rtp2httpd
-git clone https://github.com/lsydy260806/rtp2httpd feeds/packages/net/rtp2httpd
+#rm -rf feeds/luci/applications/luci-app-rtp2httpd
+#git clone https://github.com/lsydy260806/luci-app-rtp2httpd feeds/luci/applications/luci-app-rtp2httpd
+#rm -rf feeds/packages/net/rtp2httpd
+#git clone https://github.com/lsydy260806/rtp2httpd feeds/packages/net/rtp2httpd
